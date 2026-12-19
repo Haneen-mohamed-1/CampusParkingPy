@@ -1,0 +1,6 @@
+# No external packages needed: the project only uses the Python standard library.
+# Optional, only if you prefer pytest over unittest:
+# pytest
+# Optional development tools (not needed to run the program):
+# coverage, flake8   -> coverage report and style check
+# Pillow             -> only for tests/manual_table_generator.py (console screenshots)
